@@ -2,9 +2,9 @@
   <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="280" />
 </p>
 
-<h1 align="center">Fellipe Marcal</h1>
+<h1 align="center">Fellipe Marçal</h1>
 <h3 align="center">
-Tecnologia • Sistemas • Automação • Data Science
+Tecnologia • Sistemas • Automação • Integração • Data Science
 </h3>
 
 <hr>
@@ -14,7 +14,8 @@ Tecnologia • Sistemas • Automação • Data Science
 <p>
 Sou um profissional apaixonado por <strong>tecnologia</strong>, com experiência e interesse em
 <strong>sistemas</strong>, <strong>automação de processos</strong>,
-<strong>análise de dados</strong> e <strong>boas práticas de TI</strong>.
+<strong>integração de sistemas via API</strong>, <strong>análise de dados</strong>
+e <strong>boas práticas de TI</strong>.
 </p>
 
 <p>
@@ -33,7 +34,7 @@ busca de aprendizado contínuo e evolução técnica.
 <h2>🧩 Áreas de Atuação</h2>
 
 <ul>
-  <li>💻 Desenvolvimento de scripts e aplicações</li>
+  <li>💻 Desenvolvimento de scripts, APIs e aplicações web</li>
   <li>🖥️ Sistemas, infraestrutura e redes</li>
   <li>⚙️ Automação de rotinas e processos</li>
   <li>📊 Análise, tratamento e visualização de dados</li>
@@ -43,10 +44,32 @@ busca de aprendizado contínuo e evolução técnica.
 
 <hr>
 
+<h2>⭐ Projeto em destaque</h2>
+
+<h3>📦 <a href="https://github.com/Fellipemarcal/portal-pedidos">Portal de Pedidos</a></h3>
+
+<p>
+Portal web que recebe planilhas de pedido, organiza os dados e os expõe por <strong>API</strong>
+para o sistema de um fornecedor importar automaticamente, com confirmação ou erro por pedido.
+</p>
+
+<ul>
+  <li>Leitura de planilhas <code>.xls</code>, <code>.xlsx</code> e <code>.csv</code>, um pedido por aba</li>
+  <li>Código de pedido sequencial e proteção contra duplicidade</li>
+  <li>Autenticação por chave de API, filtros, relatório em PDF e interface web</li>
+  <li>Publicação em servidor Linux como serviço, atrás de túnel com HTTPS</li>
+</ul>
+
+<p>
+<strong>Stack:</strong> Python · FastAPI · SQLite · pandas · JavaScript · Linux
+</p>
+
+<hr>
+
 <h2>🛠️ Tecnologias & Ferramentas</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,docker,html,css,js,mysql,postgres,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,bash,linux,ubuntu,git,github,docker,html,css,js,mysql,postgres,vscode" />
 </p>
 
 <hr>
@@ -56,21 +79,20 @@ busca de aprendizado contínuo e evolução técnica.
 <ul>
   <li>Lógica de programação e algoritmos</li>
   <li>Versionamento de código com Git</li>
-  <li>Administração de ambientes Linux</li>
+  <li>Administração de ambientes Linux (serviços systemd, rede, backup)</li>
   <li>Containers e virtualização (Docker)</li>
-  <li>Consumo de APIs e manipulação de dados</li>
+  <li>Criação e consumo de APIs, manipulação de dados</li>
   <li>Análise de dados e projetos de Data Science</li>
   <li>Documentação técnica e organização de projetos</li>
 </ul>
 
 <hr>
 
-<h2>🚀 Projetos</h2>
+<h2>🚀 Outros projetos</h2>
 
 <ul>
   <li>⚙️ Automação de tarefas e rotinas operacionais</li>
   <li>🧪 Ferramentas internas e scripts utilitários</li>
-  <li>🌐 Aplicações e serviços</li>
   <li>📊 Projetos de análise de dados e aprendizado em Data Science</li>
 </ul>
 
